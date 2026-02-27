@@ -35,8 +35,8 @@ from email.mime.multipart import MIMEMultipart
 # export ADMIN_PASSWORD='secure_admin_password'
 
 FLASK_SECRET_KEY = os.environ.get('FLASK_SECRET_KEY', secrets.token_hex(24)) # Generates a new one if not set
-TWILIO_ACCOUNT_SID = os.environ.get('TWILIO_ACCOUNT_SID', "AC5b3060a673f3fb4ce6baa33243e4dbfc") # Placeholder, move to env var in prod
-TWILIO_AUTH_TOKEN = os.environ.get('TWILIO_AUTH_TOKEN', "72ba3909d5a76455bca0e90c0dd44d8f") # Placeholder, move to env var in prod
+TWILIO_ACCOUNT_SID = os.environ.get('TWILIO_ACCOUNT_SID', "YOUR_TWILIO_SID") # Placeholder, move to env var in prod
+TWILIO_AUTH_TOKEN = os.environ.get('TWILIO_AUTH_TOKEN',  "YOUR_TWILIO_TOKEN") # Placeholder, move to env var in prod
 TWILIO_PHONE_NUMBER = os.environ.get('TWILIO_PHONE_NUMBER', "+14847997834") # Placeholder, move to env var in prod
 ORS_API_KEY = os.environ.get('ORS_API_KEY') # This one should absolutely be set as an environment variable
 
